@@ -1,8 +1,10 @@
+# Python / Backend
 .venv/
 __pycache__/
 *.py[cod]
 *$py.class
 .env
+.env.local
 *.db
 *.sqlite
 *.sqlite3
@@ -10,3 +12,8 @@ __pycache__/
 .ruff_cache/
 dist/
 build/
+
+# Node / Frontend
+node_modules/
+.next/
+out/

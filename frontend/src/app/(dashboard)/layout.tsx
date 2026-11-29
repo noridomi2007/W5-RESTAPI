@@ -1,0 +1,16 @@
+import type * as React from "react";
+
+import { AppShell } from "@/components/app-shell";
+import { AuthGuard } from "@/components/auth-guard";
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}): React.ReactElement {
+  return (
+    <AuthGuard>
+      <AppShell>{children}</AppShell>
+    </AuthGuard>
+  );
+}
